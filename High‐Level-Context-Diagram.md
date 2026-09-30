@@ -40,4 +40,4 @@ E2 records **what students need to complete and by when**. E3 uses that informat
 
 Plain lines show which epics a user interacts with. Arrows show external data flowing into SemesterPilot. The highlighted epic identifies the proposed starting point for detailed requirements.
 
-![SemesterPilot high-level context diagram](https://github.com/user-attachments/assets/184a631d-1756-4eb4-a270-e4792540f923)
+![SemesterPilot high-level context diagram](https://github.com/user-attachments/assets/46ab9330-703f-43ad-9e8d-08a52eec8b1e)
