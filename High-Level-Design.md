@@ -16,8 +16,7 @@ The design focuses on the seven stories selected for the next sprint. Students e
 Students must be signed in before using these workflows. Authentication supplies the student’s identity for ownership checks.
 
 ## Coursework Sequence Diagram
-
-![E2 — Manage Coursework sequence diagram](https://github.com/user-attachments/assets/a6d7b3e0-f1e9-4780-9e5d-99a5201e6bb8
+![E2 — Manage Coursework sequence diagram](https://github.com/user-attachments/assets/a6d7b3e0-f1e9-4780-9e5d-99a5201e6bb8)
 
 Read each section from top to bottom. Each section represents an independent workflow the student can choose, rather than a required sequence of actions.
 
