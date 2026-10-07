@@ -16,14 +16,13 @@ The student personas represent different needs within the same student role.
 
 | ID | Epic | Main responsibility |
 |---|---|---|
-| E1 | Account & Profile Management | Registration, sign-in, profiles, interests, and account settings |
-| E2 | Coursework Management | Courses, assignments, exams, deadlines, workload, and completion status |
-| E3 | Study Planning & Calendar | Availability, study scheduling, and calendar adjustments |
-| E4 | Notifications & Reminders | Deadline and study-session reminders |
-| E5 | NYU Event Discovery & Attendance | Event discovery, saved events, invitations, and attendance |
-| E6 | Student Community & Food Forum | Food recommendations, posts, and comments |
-| E7 | Friend Connections & Messaging | Friend requests, direct messages, and coordination |
-| E8 | Platform Administration | Account management and public-content moderation |
+| E1 | Manage Account & Profile | Registration, sign-in, profiles, interests, and account settings |
+| E2 | Manage Coursework | Courses, assignments, exams, deadlines, workload, and completion status |
+| E3 | Plan Study Schedule & Calendar | Availability, study scheduling, and calendar adjustments |
+| E4 | Discover NYU Events | Event discovery, saved events, invitations, and attendance |
+| E5 | Browse Community Feed | Food recommendations, posts, and comments |
+| E6 | Connect & Message Friends | Friend requests, direct messages, and coordination |
+| E7 | Administer Platform | Account management and public-content moderation |
 
 E2 records **what students need to complete and by when**. E3 uses that information to determine **when they can study**.
 
@@ -34,10 +33,10 @@ E2 records **what students need to complete and by when**. E3 uses that informat
 
 ## First Epic for Detailed User Stories
 
-**E2 — Coursework Management** is the proposed starting epic. Students need to record their courses and academic tasks before the study scheduler can generate a useful plan.
+**E2 — Manage Coursework** is the proposed starting epic. Students need to record their courses and academic tasks before the study scheduler can generate a useful plan.
 
 ## Reading the Diagram
 
 Plain lines show which epics a user interacts with. Arrows show external data flowing into SemesterPilot. The highlighted epic identifies the proposed starting point for detailed requirements.
 
-![SemesterPilot high-level context diagram](https://github.com/user-attachments/assets/46ab9330-703f-43ad-9e8d-08a52eec8b1e)
+![SemesterPilot high-level context diagram](https://github.com/user-attachments/assets/cd52baf4-901a-477d-a93e-c9ddba69388b)
